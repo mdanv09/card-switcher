@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Zorin Ext Window Switcher MD
+Comment=Custom window switcher extension for Zorin OS
+Exec=zorin_ext_window_switcher_md
+Icon=com.mdanv.zorinextwindowswitcher
+Terminal=false
+Categories=Utility;System;
+StartupWMClass=com.mdanv.zorinextwindowswitcher

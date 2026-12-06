@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.card-switcher" path="/org/gnome/shell/extensions/card-switcher/">
+    <key name="border-width" type="i">
+      <default>1</default>
+      <summary>Card border width in pixels</summary>
+      <description>Width of the custom card border. Set to 0 to disable the custom border entirely (only theme's switcher-list border will show).</description>
+    </key>
+    <key name="border-style" type="s">
+      <default>'single'</default>
+      <summary>Border style: single or double line</summary>
+      <description>Choose between a single border line or a double-line effect (inner + outer). Valid values: 'single', 'double'.</description>
+    </key>
+    <key name="border-color" type="s">
+      <default>'rgba(136, 166, 181, 0.10)'</default>
+      <summary>Card border color (CSS color string)</summary>
+      <description>Color of the custom card border. Any valid CSS color string (rgb, rgba, hex, named). Only used when border-width > 0.</description>
+    </key>
+    <key name="border-inner-color" type="s">
+      <default>'rgba(255, 255, 255, 0.08)'</default>
+      <summary>Inner border color for double-line style (CSS color string)</summary>
+      <description>Color of the inner border line when border-style is 'double'. Any valid CSS color string.</description>
+    </key>
+    <key name="border-radius" type="i">
+      <default>14</default>
+      <summary>Card corner radius in pixels</summary>
+      <description>Corner radius for the cards. Matches the theme's default switcher-list radius.</description>
+    </key>
+    <key name="card-shape" type="s">
+      <default>'rounded'</default>
+      <summary>Card silhouette shape</summary>
+      <description>Overall shape of each card. Valid values: 'rounded' (default, soft corners), 'square' (sharp corners), 'circle', 'oval', 'portrait' (tall, fits portrait previews), 'landscape' (wide, fits landscape previews), 'star' (star frame with the preview inside), 'outline' (only the outer frame is shaped, inner content stays square).</description>
+    </key>
+    <key name="label-font-family" type="s">
+      <default>'Cantarell, Sans-Serif'</default>
+      <summary>Font family for the capsule label</summary>
+      <description>Font family for the 'AppName - Title' pill below the fan. Use a valid CSS font-family string.</description>
+    </key>
+    <key name="label-font-size" type="i">
+      <default>13</default>
+      <summary>Font size for the capsule label</summary>
+      <description>Font size in pixels for the capsule label text.</description>
+    </key>
+    <key name="label-font-weight" type="s">
+      <default>'normal'</default>
+      <summary>Font weight for the capsule label</summary>
+      <description>Font weight for the capsule label text. Valid values: 'normal', 'bold', '500', '600', etc.</description>
+    </key>
+    <key name="label-text-color" type="s">
+      <default>'#ffffff'</default>
+      <summary>Text color for the capsule label</summary>
+      <description>Text color for the capsule label. Any valid CSS color string.</description>
+    </key>
+    <key name="selected-highlight-color" type="s">
+      <default>'rgba(255, 255, 255, 0.12)'</default>
+      <summary>Highlight color for the selected card</summary>
+      <description>Background color for the selected card's face (the lifted card). Any valid CSS color string.</description>
+    </key>
+    <key name="selected-border-color" type="s">
+      <default>'rgba(255, 255, 255, 0.3)'</default>
+      <summary>Border color for the selected card</summary>
+      <description>Border color for the selected card's face. Any valid CSS color string.</description>
+    </key>
+  </schema>
+</schemalist>

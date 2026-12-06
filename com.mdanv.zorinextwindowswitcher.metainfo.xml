@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.mdanv.zorinextwindowswitcher</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Zorin Ext Window Switcher MD</name>
+  <summary>Fanned playing-card Alt+Tab window switcher for GNOME</summary>
+  <developer id="com.mdanv">
+    <name>MD_ANV</name>
+  </developer>
+  <description>
+    <p>
+      Zorin Ext Window Switcher MD replaces the default Alt+Tab switcher in GNOME Shell with a fanned hand of playing cards.
+      Every card is a live, continuously updated preview of an open window, and the owning app icon is crowned above each card.
+    </p>
+    <p>
+      The deck deals itself out into a smooth arc, the selected window lifts and grows to the front of the hand, and the whole overlay follows your active Zorin or GNOME theme.
+      Card shape, border, and colours are fully configurable from the extension preferences.
+    </p>
+  </description>
+  <launchable type="desktop-id">com.mdanv.zorinextwindowswitcher.desktop</launchable>
+  <url type="homepage">https://github.com/mdanv09/card-switcher</url>
+  <url type="bugtracker">https://github.com/mdanv09/card-switcher/issues</url>
+  <screenshots>
+    <screenshot type="default">
+      <image type="source">https://raw.githubusercontent.com/mdanv09/card-switcher/main/assets/screenshots/screenshot-1.png</image>
+      <caption>The fanned playing-card switcher with live window previews</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source">https://raw.githubusercontent.com/mdanv09/card-switcher/main/assets/screenshots/screenshot-2.png</image>
+      <caption>Oval card shape with the crowned app icon</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source">https://raw.githubusercontent.com/mdanv09/card-switcher/main/assets/screenshots/screenshot-3.png</image>
+      <caption>Landscape card layout across the fan</caption>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="1.0.0" date="2026-12-05">
+      <description>
+        <p>Initial release of Zorin Ext Window Switcher MD.</p>
+      </description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1"/>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <provides>
+    <binary>zorin_ext_window_switcher_md</binary>
+  </provides>
+</component>

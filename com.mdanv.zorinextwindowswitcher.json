@@ -1,0 +1,59 @@
+{
+    "app-id": "com.mdanv.zorinextwindowswitcher",
+    "runtime": "org.gnome.Platform",
+    "runtime-version": "48",
+    "sdk": "org.gnome.Sdk",
+    "command": "zorin_ext_window_switcher_md",
+    "finish-args": [
+        "--share=ipc",
+        "--talk-name=org.freedesktop.Notifications",
+        "--device=dri"
+    ],
+    "cleanup": [
+        "/include",
+        "/lib/pkgconfig",
+        "/share/pkgconfig",
+        "/share/aclocal",
+        "/share/man",
+        "/share/doc",
+        "/share/gtk-doc",
+        "/share/vala",
+        "/share/gir-1.0",
+        "/cache",
+        "/node_modules",
+        "/.cache",
+        "*.a",
+        "*.la"
+    ],
+    "sources": [
+        {
+            "type": "git",
+            "url": "https://github.com/mdanv09/card-switcher.git",
+            "branch": "main"
+        }
+    ],
+    "modules": [
+        {
+            "name": "zorin-ext-window-switcher-md",
+            "buildsystem": "simple",
+            "build-commands": [
+                "install -d /app/share/gnome-shell/extensions/card-switcher@local",
+                "install -Dm644 card-switcher@local/metadata.json /app/share/gnome-shell/extensions/card-switcher@local/metadata.json",
+                "install -Dm644 card-switcher@local/extension.js /app/share/gnome-shell/extensions/card-switcher@local/extension.js",
+                "install -Dm644 card-switcher@local/prefs.js /app/share/gnome-shell/extensions/card-switcher@local/prefs.js",
+                "install -Dm644 card-switcher@local/stylesheet.css /app/share/gnome-shell/extensions/card-switcher@local/stylesheet.css",
+                "install -Dm644 card-switcher@local/README.md /app/share/gnome-shell/extensions/card-switcher@local/README.md",
+                "install -Dm644 card-switcher@local/LICENSE /app/share/gnome-shell/extensions/card-switcher@local/LICENSE",
+                "install -d /app/share/glib-2.0/schemas",
+                "install -Dm644 card-switcher@local/schemas/org.gnome.shell.extensions.card-switcher.gschema.xml /app/share/glib-2.0/schemas/org.gnome.shell.extensions.card-switcher.gschema.xml",
+                "glib-compile-schemas /app/share/glib-2.0/schemas",
+                "install -Dm644 com.mdanv.zorinextwindowswitcher.desktop /app/share/applications/com.mdanv.zorinextwindowswitcher.desktop",
+                "install -Dm644 com.mdanv.zorinextwindowswitcher.metainfo.xml /app/share/metainfo/com.mdanv.zorinextwindowswitcher.metainfo.xml",
+                "install -Dm644 assets/icon.png /app/share/icons/hicolor/512x512/apps/com.mdanv.zorinextwindowswitcher.png",
+                "install -Dm644 assets/icon-256.png /app/share/icons/hicolor/256x256/apps/com.mdanv.zorinextwindowswitcher.png",
+                "install -d /app/bin",
+                "printf '%s\\n' '#!/bin/sh' 'echo Zorin Ext Window Switcher MD is a GNOME Shell extension.' 'echo Enable it from the Extensions app, then use Alt+Tab. UUID: card-switcher@local' > /app/bin/zorin_ext_window_switcher_md && chmod 755 /app/bin/zorin_ext_window_switcher_md"
+            ]
+        }
+    ]
+}

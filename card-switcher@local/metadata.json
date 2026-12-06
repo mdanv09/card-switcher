@@ -1,0 +1,13 @@
+{
+    "name": "Zorin Card Window Switcher",
+    "description": "Turns Alt+Tab into a fanned hand of playing cards. Every card is a live, ever-updating preview of an open window, with its app icon crowned above it. The deck deals itself out into a smooth arc, the selected window rises and grows, and the whole overlay adopts your active Zorin / GNOME theme.",
+    "uuid": "card-switcher@local",
+    "version": 1,
+    "shell-version": [
+        "46",
+        "47",
+        "48"
+    ],
+    "url": "https://github.com/mdanv09/card-switcher",
+    "settings-schema": "org.gnome.shell.extensions.card-switcher"
+}

@@ -1,0 +1,35 @@
+/* Zorin Card Window Switcher — fanned playing-card Alt+Tab overlay.
+ *
+ * The shaped card frame (corner radius / circle / oval / star silhouette),
+ * the border and the preview inset are all generated dynamically in
+ * extension.js (_computeCardMetrics / _applyBorderStyles) so they can follow
+ * the user's settings and the active theme. This file only supplies the few
+ * static bits the dynamic sheet does not, and deliberately sets NO
+ * border-radius/box-shadow here so the dynamic shape is never overridden by a
+ * fixed rectangle. */
+
+.card-switcher-card.switcher-list {
+    padding: 0;
+}
+
+/* The face and the live preview are pure containers. Keep them transparent so
+ * they never paint a rectangular panel/border over the shaped card. */
+.card-switcher-card .card-face,
+.card-switcher-card .card-thumb {
+    background-color: transparent;
+}
+
+.card-icon {
+    icon-size: 48px;
+}
+
+/* Fallback tile shown only when a window has no live preview. */
+.card-thumb-placeholder,
+.card-preview-placeholder {
+    background-color: rgba(128, 128, 128, 0.25);
+    border-radius: 8px;
+}
+
+.card-switcher-overlay {
+    background-color: rgba(0, 0, 0, 0.35);
+}

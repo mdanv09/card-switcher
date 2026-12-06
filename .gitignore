@@ -1,0 +1,13 @@
+# Build artifacts (never commit these)
+.build/
+dist/
+*.shell-extension.zip
+node_modules/
+.cache/
+__pycache__/
+*.pyc
+
+# Flatpak build output
+.flatpak-builder/
+build-dir/
+repo/
